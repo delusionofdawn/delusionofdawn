@@ -8,5 +8,5 @@
   <img src="https://file.garden/aQFO_1ZIXFKYuf0Y/Untitled211_20261105160113.png" width="400">
 </p>
 <p align="center">
-  <a href="https://rentry.co/shurikoil">rentry</a>
+  <a href="https://rentry.co/thiefrest">rentry</a>
 </p>
