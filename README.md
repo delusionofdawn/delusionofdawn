@@ -9,7 +9,7 @@
 </div>
 ㅤ
 <div align="center">
-  c + h freelyㅤ♡ㅤmostlyㅤofftab/w2i
+  c + h freelyㅤ♡ㅤmostlyㅤofftab / w2i
 </div>
 ㅤ
 <div align="center">
